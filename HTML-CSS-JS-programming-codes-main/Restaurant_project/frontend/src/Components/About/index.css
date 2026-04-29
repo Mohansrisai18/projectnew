@@ -1,0 +1,75 @@
+.wcu_section {
+  background-color: #E2EAF4;
+  padding: 50px 20px;
+}
+
+.wcu_container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.wcu_head {
+  color: #47474D;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.wcu_description {
+  color: #BAB6C3;
+  font-family: "Roboto", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.wcu_cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.wcu_card {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #F28687;
+  border-radius: 16px;
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+.wcu_image {
+  width: 90px;
+  height: 87px;
+}
+
+.wuc_card_head {
+  color: #47474D;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  margin-top: 15px;
+}
+
+.wuc_description {
+  color: #8C8A91;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.offers {
+  color: #d9534f;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .wcu_cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}

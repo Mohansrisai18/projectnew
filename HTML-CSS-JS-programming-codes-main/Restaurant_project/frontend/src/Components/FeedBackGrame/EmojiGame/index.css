@@ -1,0 +1,11 @@
+.main_container_EmojiList {
+  background-image: linear-gradient(to right, #9796f0, #fbc7d4);
+  padding: 20px;
+}
+.unorderList_EmojiList {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,38 @@
+/* Write your code here. */
+.Navbar_container {
+  background-color: hsl(38, 82%, 85%);
+  padding: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  list-style-type: none;
+  border-radius: 20px;
+}
+.Image_logo {
+  display: flex;
+}
+.EmojiHEading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: 700;
+}
+.NavBar_ScoreCards {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+.NavBar_Score {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: 700;
+  margin: 20px;
+}
+.NavBar_total_Score {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: 700;
+  margin: 20px;
+}

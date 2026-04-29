@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: #6b7280;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.logo-image {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.md-hidden {
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .md-hidden {
+    display: none;
+  }
+}
+
+.toggle-button {
+  color: #ffffff;
+}
+
+.toggle-button:focus {
+  outline: none;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: absolute;
+  top: 64px;
+  left: 0;
+  width: 100%;
+  background-color: #6b7280;
+  z-index: 10;
+}
+
+@media (min-width: 768px) {
+  .nav-menu {
+    position: static;
+    width: auto;
+    background-color: transparent;
+  }
+}
+
+.nav-items {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+
+@media (min-width: 768px) {
+  .nav-items {
+    flex-direction: row;
+    gap: 16px;
+    padding: 0;
+  }
+}
+
+.nav-link {
+  color: #1f2937;
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  padding: 8px 0;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #eab308;
+}
+
+@media (min-width: 768px) {
+  .nav-link {
+    padding: 0;
+  }
+}
+
+.banner-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.banner-content {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-heading {
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 36px;
+  font-style: italic;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+  .banner-heading {
+    font-size: 48px;
+  }
+}
+
+.banner-caption {
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 24px;
+  font-style: italic;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .banner-caption {
+    font-size: 30px;
+  }
+}
+
+.banner-button {
+  background-color: #eab308;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.banner-button:hover {
+  background-color: #ca8a04;
+}
+
+.banner-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.container {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  text-align: center;
+}

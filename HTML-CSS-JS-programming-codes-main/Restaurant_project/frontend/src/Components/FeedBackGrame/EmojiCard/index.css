@@ -1,0 +1,18 @@
+/* Write your code here. */
+.EmojiBackground {
+  background-color: hsl(38, 82%, 85%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  padding: 60px;
+  margin: 10px;
+}
+.list_Emoji {
+  list-style-type: none;
+}
+.button_in_EmojiCard {
+  background-color: transparent;
+  border: 0px;
+}
